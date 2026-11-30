@@ -342,7 +342,8 @@
  .analytics-consent-actions .btn {padding-inline:5px;font-size:.81rem}
 }
 
-/* v0.12.9.5.23 — official multilingual information page link */
-.home-discover{text-align:center;margin:10px 0 15px}
-.home-discover-link{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:8px 18px;font-size:.94rem;font-weight:700;color:#285d37;text-decoration:underline;text-underline-offset:3px;border-radius:12px}
-.home-discover-link:focus-visible{outline:2px solid #347a46;outline-offset:3px}
+/* v0.12.9.5.24 — home action positions; reuse secondary button design */
+.home-actions .received-invite-btn{margin-top:0}
+.home-discover{margin:12px 0 15px}
+.home-discover-button{display:flex;align-items:center;justify-content:center;text-align:center;text-decoration:none;gap:7px}
+.home-discover-button::before{content:"ℹ️";font-size:1em}
