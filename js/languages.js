@@ -139,3 +139,12 @@ Object.assign(window.I18N["zh"],{"bannerBody": "6 Sudoku 是免费游戏，我�
 Object.assign(window.I18N["ru"],{"bannerBody": "6 Sudoku бесплатна, и мы хотим сохранить её бесплатной! С вашего согласия Google Analytics помогает нам понять, как используется игра, и улучшать её. Вы можете свободно согласиться или отказаться: игра останется бесплатной в любом случае.", "controllerTitle": "👤 Кто обрабатывает данные", "controllerBody": "Оператор персональных данных 6 Sudoku — Alessandro Ronci, физическое лицо. По вопросам доступа, исправления или удаления данных пишите на 6sudoku@gmail.com."});
 Object.assign(window.I18N["ro"],{"bannerBody": "6 Sudoku este gratuit și vrem să rămână așa! Cu acordul tău, Google Analytics ne ajută să înțelegem cum este folosit jocul și să îl îmbunătățim. Poți accepta sau refuza liber: jocul rămâne gratuit în ambele cazuri.", "controllerTitle": "👤 Cine gestionează datele", "controllerBody": "Operatorul de date pentru 6 Sudoku este Alessandro Ronci, persoană fizică. Pentru informații sau cereri de acces, rectificare ori ștergere, scrie la 6sudoku@gmail.com."});
 Object.assign(window.I18N["pl"],{"bannerBody": "6 Sudoku jest bezpłatne i chcemy, aby tak pozostało! Za Twoją zgodą Google Analytics pomaga nam poznać sposób korzystania z gry i ją ulepszać. Możesz swobodnie zaakceptować lub odmówić: gra pozostanie bezpłatna w obu przypadkach.", "controllerTitle": "👤 Kto zarządza danymi", "controllerBody": "Administratorem danych 6 Sudoku jest Alessandro Ronci jako osoba fizyczna. W sprawie informacji, dostępu, sprostowania lub usunięcia danych napisz na 6sudoku@gmail.com."});
+
+Object.assign(window.I18N["it"], {"discover6Sudoku":"Scopri 6 Sudoku"});
+Object.assign(window.I18N["en"], {"discover6Sudoku":"Discover 6 Sudoku"});
+Object.assign(window.I18N["de"], {"discover6Sudoku":"6 Sudoku entdecken"});
+Object.assign(window.I18N["fr"], {"discover6Sudoku":"Découvrir 6 Sudoku"});
+Object.assign(window.I18N["zh"], {"discover6Sudoku":"了解 6 Sudoku"});
+Object.assign(window.I18N["ru"], {"discover6Sudoku":"Узнать о 6 Sudoku"});
+Object.assign(window.I18N["ro"], {"discover6Sudoku":"Descoperă 6 Sudoku"});
+Object.assign(window.I18N["pl"], {"discover6Sudoku":"Poznaj 6 Sudoku"});
